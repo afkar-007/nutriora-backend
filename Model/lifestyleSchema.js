@@ -42,10 +42,10 @@ const LifeStyleSchema = new mongoose.Schema({
     type: String,
     required: true,
   },
-  // medicalConditions: {
-  //   type:[String],
-  //   default:[]
-  // },
+  medicalConditions: {
+    type:[String],
+    default:[]
+  },
   digestiveIssues: {
     type: String,
   },
